@@ -6,7 +6,7 @@
 
 2.打开已创建Repository的Setting页面勾选Features 栏目中的这两个选项 **Wikis**和**Restrict editing to collaborators only**(这两个选项默认是开启的该步骤可以跳过)
 
-![Features栏目选项]()
+![Features栏目选项](images/setting_features.png)
 
 3.进入GitHub该Repository中的Wiki栏目，复制该栏目下**Clone this wiki locally**中的内容，把Wiki clone 到本地并进入该目录
 
